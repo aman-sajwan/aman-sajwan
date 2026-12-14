@@ -1,6 +1,12 @@
 # 💫 About Me:
-I currently work at Vastedge<br>I am a Software Developer<br>I have 2+ years of experience in Front End Development
 
+I am a Software Engineer with 3+ years of experience in Full Stack Development, specializing in React.js, Next.js, TypeScript, Python, Django, and FastAPI.
+
+Previously worked with **SGSN Associates, Vastedge, and PushIdeas INC**, building scalable web applications, enterprise platforms, backend services, and AI-powered solutions.
+
+Currently exploring new opportunities where I can leverage my technical skills and contribute to innovative projects.
+
+**Current Status:** Not Currently Employed | Immediate Joiner
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/aman-sajwan-556954275) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sajwanaman986@gmail.com) 
